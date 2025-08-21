@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML-форми</title>
+</head>
+<body>
+  <h1>Реєстрація користувача</h1>
+
+  <form action="#" method="post">
+    <!-- Ім’я -->
+    <label for="name">Ім’я:</label>
+    <input type="text" id="name" name="name" required>
+    <br><br>
+
+    <!-- Електронна пошта -->
+    <label for="email">Ел. пошта:</label>
+    <input type="email" id="email" name="email" required>
+    <br><br>
+
+    <!-- Пароль -->
+    <label for="password">Пароль:</label>
+    <input type="password" id="password" name="password" required>
+    <br><br>
+
+    <!-- Вибір статі -->
+    <p>Стать:</p>
+    <label><input type="radio" name="gender" value="male"> Чоловіча</label>
+    <label><input type="radio" name="gender" value="female"> Жіноча</label>
+    <br><br>
+
+    <!-- Інтереси -->
+    <p>Ваші інтереси:</p>
+    <label><input type="checkbox" name="interests" value="coding"> Програмування</label>
+    <label><input type="checkbox" name="interests" value="music"> Музика</label>
+    <label><input type="checkbox" name="interests" value="sport"> Спорт</label>
+    <br><br>
+
+    <!-- Вибір міста -->
+    <label for="city">Місто:</label>
+    <select id="city" name="city">
+      <option value="kyiv">Київ</option>
+      <option value="lviv">Львів</option>
+      <option value="kharkiv">Харків</option>
+    </select>
+    <br><br>
+
+    <!-- Коментар -->
+    <label for="message">Коментар:</label><br>
+    <textarea id="message" name="message" rows="4" cols="40"></textarea>
+    <br><br>
+
+    <!-- Кнопка відправки -->
+    <button type="submit">Відправити</button>
+  </form>
+</body>
+</html>
